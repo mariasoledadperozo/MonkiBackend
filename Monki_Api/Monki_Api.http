@@ -1,0 +1,6 @@
+@Monki_Api_HostAddress = http://localhost:5289
+
+GET {{Monki_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
